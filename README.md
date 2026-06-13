@@ -1,6 +1,8 @@
 # qwopustest
 
-This is me testing out Qwopus3.6 locally on my M4 Max Mac. Special thanks to No-Statement-0001 on Reddit for the jinja template that glues all of this together.
+This is me testing out Qwopus3.6 locally on my M4 Max Mac. Special thanks to No-Statement-0001 on Reddit for the jinja template that glues all of this together. 
+
+All in all this was a good experience. The responses came back relatively quickly - slower than Opus - expected. The quality is pretty decent. I'll start using it on my projects to see what it can really do.
 
 ## Getting Started
 
